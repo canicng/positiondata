@@ -269,3 +269,24 @@ Similarly, we can get the basic technical capabilities of this sensor with the f
  Serial.println("------------------------------------");
  Serial.println("");
 ```
+
+## Examples ##
+
+This repository includes example sketches demonstrating how to use the Adafruit Unified Sensor library:
+
+### Orientation Data Logger
+
+A complete example for collecting and storing orientation data (roll, pitch, heading) is available in `examples/orientation_logger/`. This example demonstrates:
+
+- Real-time orientation data collection from compatible sensors (e.g., BNO055)
+- Data logging to SD card in CSV format
+- Serial output for real-time monitoring
+- Configurable sampling rate (default: 10Hz)
+
+**Key features:**
+- Automatic SD card file creation with sequential naming
+- Dual output: SD card storage + Serial monitoring
+- CSV format for easy data analysis
+- Template code that can be adapted to any orientation sensor
+
+See [examples/orientation_logger/README.md](examples/orientation_logger/README.md) for detailed usage instructions, wiring diagrams, and configuration options.
